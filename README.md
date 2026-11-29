@@ -190,7 +190,8 @@ CastDesk's own code drew them.)
 ## Settings
 
 Open **Settings…** from the tray menu. Changes take effect when you click **Save**; there's no need to restart
-CastDesk. The general settings and updates are on the left, the advanced ones on the right.
+CastDesk. The general settings and updates are on the left, the advanced ones on the right. The Settings window and
+the tray menu follow Windows' app mode (Settings → Personalization → Colors): dark when Windows is dark.
 
 ![CastDesk Settings window](docs/screenshots/settings.png)
 
@@ -459,6 +460,7 @@ Updates/
   UpdateService.cs     GitHub release check, verified installer download, runs the installer
 UI/
   SettingsForm.cs      The Settings window
+  DarkTheme.cs         Dark Settings window and tray menu when Windows is in dark mode
 Interop/
   WindowTheme.cs       Dark title bar
   AudioSessionRenamer.cs  Names the TV app's sound "CastDesk" in the volume mixer

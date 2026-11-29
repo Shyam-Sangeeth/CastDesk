@@ -129,6 +129,9 @@ public sealed class MainForm : Form
         trayMenu.Items.Add(new ToolStripMenuItem("Settings…", null, (_, _) => OpenSettings()));
         trayMenu.Items.Add(new ToolStripSeparator());
         trayMenu.Items.Add(new ToolStripMenuItem("Exit", null, (_, _) => ExitApplication()));
+        // Dark when Windows is in dark mode; checked each time it opens, so a theme change shows at once.
+        DarkTheme.Apply(trayMenu);
+        trayMenu.Opening += (_, _) => DarkTheme.Apply(trayMenu);
 
         _trayIcon = new NotifyIcon
         {

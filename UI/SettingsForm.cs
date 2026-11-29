@@ -158,6 +158,7 @@ internal sealed class SettingsForm : Form
             ? $"You have CastDesk {UpdateService.CurrentVersion}."
             : $"CastDesk {FoundUpdate.Version} is available (you have {UpdateService.CurrentVersion}).");
 
+        DarkTheme.Apply(this); // when Windows is in dark mode
         ResumeLayout(performLayout: true);
     }
 
